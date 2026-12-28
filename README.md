@@ -29,7 +29,7 @@
 ## 03. What I Have Experienced
 
 <div align="center">
-  <img src="./experience-flow.svg" width="680" alt="네 가지 경험을 기획 역량으로 연결하는 흐름도">
+  <img src="./experience-flow-v3.png" width="680" alt="네 가지 경험을 기획 역량으로 연결하는 흐름도">
 </div>
 
 서로 다른 분야에서 쌓은 경험을 문제 정의와 해결 과정 설계라는 공통 역량으로 연결하고 있습니다.
