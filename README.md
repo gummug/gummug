@@ -2,54 +2,41 @@
 
 # HYEONGJU PARK
 
-### Service Planning · AI · Data Analytics
+### Planner · Problem Solver
 
-**배운 지식을 실제 문제 해결로 연결합니다.**
+**복잡한 문제를 발견하고, 해결의 흐름을 설계합니다.**
 
-*From Knowledge to Action.*
+*From Problem to Plan, From Plan to Action.*
 
 </div>
 
 ---
 
-## 👋 About Me
+## 01. Who I Am
 
-안녕하세요. 박형주입니다.
+안녕하세요. 박형주입니다. 서로의 시야를 잇고, 생각의 한계를 넓히는 기획자를 지향합니다.
 
-경영정보학을 전공하고 인사 실무와 기업교육 기획을 경험하며,
-사람과 조직이 마주하는 문제에 관심을 가져왔습니다.
+경영정보학을 전공하고 인사 실무, 기업교육 기획, 데이터 분석, AI 활용을 경험했습니다. 사람의 목소리에서 문제를 발견하고, 데이터에서 근거를 찾으며, 기술을 활용해 해결 방법을 설계하고자 합니다.
 
-현재는 AI와 데이터를 활용하여 문제를 정의하고,
-실질적인 해결 방법을 설계하는 서비스 기획 역량을 쌓고 있습니다.
+## 02. How I Think
 
-## 🎯 What I Do
+기획은 문제를 발견하는 것에서 시작해 해결 방법을 설계하고 검증하는 과정이라고 생각합니다.
 
-| 분야 | 관심 영역 |
-|---|---|
-| Service Planning | 사용자 문제 정의, 요구사항 분석, 서비스 설계 |
-| AI & Automation | LLM, RAG, 업무 자동화 |
-| Data Analytics | 데이터 전처리, 고객 리뷰 분석 |
-| HR & Learning | 교육 요구분석, 역량 개발, 교육기획 |
+<div align="center">
+  <img src="./planning-flow.svg" width="420" alt="문제 발견, 원인 분석, 해결 방법 설계, 실행 및 검증, 피드백 및 개선의 흐름도">
+</div>
 
-## 🛠 Tech & Tools
+## 03. What I Have Experienced
 
-### Data & Automation
+| People | Education | Data | Technology |
+| :---: | :---: | :---: | :---: |
+| 인사 실무·행사 기획 | 요구분석·교육 설계 | 고객 리뷰 분석 | AI·RAG·자동화 |
 
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
-![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=flat-square)
+<div align="center">
+  <img src="./experience-flow.svg" width="680" alt="네 가지 경험을 기획 역량으로 연결하는 흐름도">
+</div>
 
-### AI
-
-![LLM](https://img.shields.io/badge/LLM-412991?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-555555?style=flat-square)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square)
-
-### Planning & Collaboration
-
-![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+서로 다른 분야에서 쌓은 경험을 문제 정의와 해결 과정 설계라는 공통 역량으로 연결하고 있습니다.
 
 ## 📂 Projects
 
@@ -58,7 +45,7 @@
 
 - 개인의 지식과 실제 상황을 연결하는 서비스 기획
 - 지식 활용 방법 및 실행 가이드 설계
-- Status: Planning
+- Status: Planning (기획 중)
 
 ### 02. AI-powered RAG Assistant
 > 로컬 LLM 기반 사내 규정 질의응답 에이전트
@@ -97,7 +84,6 @@
 
 <div align="center">
 
-**From Knowledge to Action.**
+**From Problem to Plan, From Plan to Action.**
 
 </div>
-
