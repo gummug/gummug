@@ -28,10 +28,6 @@
 
 ## 03. What I Have Experienced
 
-| People | Education | Data | Technology |
-| :---: | :---: | :---: | :---: |
-| 인사 실무·행사 기획 | 요구분석·교육 설계 | 고객 리뷰 분석 | AI·RAG·자동화 |
-
 <div align="center">
   <img src="./experience-flow.svg" width="680" alt="네 가지 경험을 기획 역량으로 연결하는 흐름도">
 </div>
